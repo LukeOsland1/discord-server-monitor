@@ -1,0 +1,6 @@
+discord.py>=2.3.0
+aiohttp>=3.8.0
+beautifulsoup4>=4.11.0
+pyyaml>=6.0
+asyncio-cron>=0.0.5
+python-dotenv>=1.0.0

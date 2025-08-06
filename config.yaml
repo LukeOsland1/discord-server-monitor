@@ -1,0 +1,53 @@
+# Discord Bot Configuration
+discord:
+  token: "YOUR_DISCORD_BOT_TOKEN_HERE"
+  guild_id: null  # Optional: restrict to specific server
+  notification_channel: null  # Channel ID for notifications
+
+# Server Monitoring Configuration
+monitoring:
+  check_interval: 60  # seconds between checks
+  timeout: 10  # request timeout in seconds
+  retry_attempts: 3
+  retry_delay: 5  # seconds between retries
+
+# Servers to monitor
+servers:
+  - name: "US East"
+    url: "https://example.com/server-status/us-east"
+    region: "North America"
+    enabled: true
+    online_text: "server is online"  # Text that indicates server is online
+    
+  - name: "US West"  
+    url: "https://example.com/server-status/us-west"
+    region: "North America"
+    enabled: true
+    online_text: "server is online"
+    
+  - name: "EU Central"
+    url: "https://example.com/server-status/eu-central" 
+    region: "Europe"
+    enabled: true
+    online_text: "server is online"
+    
+  - name: "Asia Pacific"
+    url: "https://example.com/server-status/ap"
+    region: "Asia"
+    enabled: true
+    online_text: "server is online"
+
+# Notification settings
+notifications:
+  mention_role: null  # Role ID to mention on outages
+  embed_color_online: 0x00ff00  # Green
+  embed_color_offline: 0xff0000  # Red
+  quiet_hours:
+    enabled: false
+    start_hour: 23  # 11 PM
+    end_hour: 7     # 7 AM
+    timezone: "UTC"
+
+# Database settings
+database:
+  file: "server_status.db"
